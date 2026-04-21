@@ -1,0 +1,2 @@
+# python_assignment_8th_to_22nd
+for_loop_concept
